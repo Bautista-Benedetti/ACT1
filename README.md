@@ -45,7 +45,18 @@ jupyter notebook
 ```
 Dentro de Jupyter, navega hasta la carpeta `notebooks` y abre el archivo correspondiente.
 
-
+## Estructura del Proyecto
+```
+proyecto/
+│── notebooks/           # Notebooks con analisis y resultados
+│   ├── ACT1.ipynb       # Script del jupyter notebook
+│── src/                 # Código fuente y funciones
+│   ├── __init__.py      # Este archivo lo hace un paquete
+│   ├── funciones.py     # Modulo con funciones principales
+│── main.py              # Script principal del ejercicio
+│── README.md            # Instrucciones y documentación
+│── requirements.txt     # Dependencias del proyecto
+```
 
 ## Autor
 Bautista Benedetti  legajo 17846/7
